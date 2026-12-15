@@ -1,0 +1,15 @@
+{
+  "term": "open source intelligence",
+  "telegram_seeds": ["fixture_channel"],
+  "github_seeds": ["example-org/brand-tool"],
+  "output_dir": "output/example_run",
+  "post_limit": 60,
+  "hops": 1,
+  "github_search_limit": 20,
+  "delay_min": 0.8,
+  "delay_max": 1.6,
+  "watchdog": ["watchdog_channel"],
+  "exclude_domains": [],
+  "defang": true,
+  "anonymize": false
+}
