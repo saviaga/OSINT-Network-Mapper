@@ -164,8 +164,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="onm",
         description=(
-            "OSINT Network Mapper — passively map Telegram channels and GitHub repos "
-            "into a Gephi-ready network (public pages only, logged-out HTTP GET)."
+            "OSINT Network Mapper — map public Telegram channels, GitHub repos, "
+            "domains and bots into a Gephi-ready network (logged-out HTTP GET only)."
         ),
     )
     parser.add_argument("--version", action="version", version=f"onm {__version__}")

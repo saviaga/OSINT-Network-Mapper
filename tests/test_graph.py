@@ -45,19 +45,19 @@ def test_graph_edge_types_and_watchdog(tmp_path: Path):
     )
     builder.ingest_github_repo(
         {
-            "full_name": "example-org/brand-tool",
+            "full_name": "example-org/sample-tool",
             "owner_type": "Organization",
             "stars": 42,
             "telegram_links": ["fixture_channel"],
-            "bot_links": ["BrandSupportBot"],
-            "domains": ["brand.example.com"],
+            "bot_links": ["SampleSupportBot"],
+            "domains": ["docs.example.com"],
         }
     )
     builder.ingest_readme_pairs(
-        [{"repo_a": "example-org/brand-tool", "repo_b": "alice-dev/brand-tool-fork", "score": 0.95}],
+        [{"repo_a": "example-org/sample-tool", "repo_b": "alice-dev/sample-tool-fork", "score": 0.95}],
         repo_created={
-            "example-org/brand-tool": "2024-01-10T00:00:00Z",
-            "alice-dev/brand-tool-fork": "2025-06-01T00:00:00Z",
+            "example-org/sample-tool": "2024-01-10T00:00:00Z",
+            "alice-dev/sample-tool-fork": "2025-06-01T00:00:00Z",
         },
     )
 

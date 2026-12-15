@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "osint-network-mapper"
 version = "0.1.0"
-description = "Passive, logged-out OSINT mapper for Telegram channels and GitHub repos → Gephi-ready networks"
+description = "General-purpose, passive OSINT mapper: public Telegram + GitHub → Gephi-ready networks with evidence"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
