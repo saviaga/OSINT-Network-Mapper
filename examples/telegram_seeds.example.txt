@@ -1,0 +1,3 @@
+# One Telegram channel handle per line (with or without @)
+# Public preview pages only: https://t.me/s/<handle>
+fixture_channel

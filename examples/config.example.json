@@ -1,0 +1,15 @@
+{
+  "term": "open source intelligence",
+  "telegram_seeds": ["telegram"],
+  "github_seeds": ["github/gitignore"],
+  "output_dir": "output/example_run",
+  "post_limit": 60,
+  "hops": 0,
+  "github_search_limit": 20,
+  "delay_min": 0.8,
+  "delay_max": 1.6,
+  "watchdog": [],
+  "exclude_domains": [],
+  "defang": true,
+  "anonymize": false
+}
